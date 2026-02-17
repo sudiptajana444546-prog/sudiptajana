@@ -1,2 +1,2 @@
 # sudiptajana
-thish is my git respository.
+This is my Git Respository.
